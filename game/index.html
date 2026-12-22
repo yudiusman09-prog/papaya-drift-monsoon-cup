@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Papaya Drift: Monsoon Cup</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="720" aria-label="Papaya Drift kart racing game"></canvas>
+
+  <section id="titleCard" class="card">
+    <p class="kicker">MONSOON BAY CIRCUIT · 3 LAPS · 8 KARTS</p>
+    <h1>PAPAYA<br><span>DRIFT</span></h1>
+    <p class="sub">Monsoon Cup</p>
+    <p class="blurb">Out-drift seven rival racers around a rain-washed harbour circuit.
+      Grab item crates, charge your drift, spend a sambal boost at exactly the
+      wrong moment for everyone else — and cross the finish first.</p>
+    <button id="startBtn" type="button">🏁 Start the race</button>
+    <div class="keys">
+      <span><kbd>↑</kbd><kbd>W</kbd> accelerate</span>
+      <span><kbd>←</kbd><kbd>→</kbd> steer</span>
+      <span><kbd>↓</kbd> brake</span>
+      <span><kbd>Shift</kbd> drift</span>
+      <span><kbd>Space</kbd> use item</span>
+      <span><kbd>P</kbd> pause</span>
+      <span><kbd>M</kbd> mute</span>
+    </div>
+  </section>
+
+  <section id="pauseCard" class="card small hidden">
+    <h2>Paused</h2>
+    <p>The rain can wait. Your rivals, politely, also wait.</p>
+    <button id="resumeBtn" type="button">Resume</button>
+    <button id="restartBtn" type="button" class="ghost">Restart race</button>
+  </section>
+
+  <section id="resultCard" class="card small hidden">
+    <p class="kicker" id="resultKicker">FINISH</p>
+    <h2 id="resultTitle">1st place!</h2>
+    <ol id="resultList"></ol>
+    <p id="resultStats" class="blurb"></p>
+    <button id="againBtn" type="button">Race again</button>
+  </section>
+
+  <nav id="touch" aria-label="On-screen driving controls">
+    <div class="cluster">
+      <button data-hold="left" type="button" aria-label="Steer left">◀</button>
+      <button data-hold="right" type="button" aria-label="Steer right">▶</button>
+    </div>
+    <div class="cluster">
+      <button data-hold="item" type="button" aria-label="Use item">★</button>
+      <button data-hold="drift" type="button" aria-label="Drift">DRIFT</button>
+      <button data-hold="down" type="button" aria-label="Brake">▼</button>
+      <button data-hold="up" type="button" class="gas" aria-label="Accelerate">▲</button>
+    </div>
+  </nav>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
